@@ -18,7 +18,6 @@ A full-stack web application that allows film enthusiasts to explore movies, act
 - **Type Safety**: Full TypeScript implementation on frontend
 - **Database Relationships**: Proper many-to-many relationships between movies, actors, and genres
 - **Docker Support**: Containerized application with Docker Compose
-- **Testing**: Unit tests for both backend and frontend
 - **Linting**: Code quality enforcement with ESLint and Flake8
 
 ## 🏗️ Architecture
@@ -122,32 +121,6 @@ movie-explorer/
    ```
 
    The frontend will be available at http://localhost:5173
-
-## 🧪 Running Tests
-
-### Backend Tests
-```bash
-cd backend
-python -m pytest tests/ -v
-```
-
-### Frontend Tests
-```bash
-cd frontend
-npm run test
-```
-
-### Test Coverage
-```bash
-# Backend
-cd backend
-coverage run -m pytest tests/
-coverage report
-
-# Frontend
-cd frontend
-npm run test -- --coverage
-```
 
 ## 🔧 API Documentation
 
